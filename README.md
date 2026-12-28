@@ -2,6 +2,19 @@
 
 A beginner machine-learning project that classifies Iris flowers into three species using the built-in Iris dataset from scikit-learn.
 
+## Visual workflow
+
+```mermaid
+flowchart TD
+    A["Load Iris dataset"] --> B["Explore and visualize data"]
+    B --> C["Stratified 80/20 train-test split"]
+    C --> D["Train Random Forest (100 trees)"]
+    D --> E["Predict test labels"]
+    E --> F["Evaluate: accuracy, report, confusion matrix"]
+    D --> G["Feature importance"]
+    G --> H["Try new flower measurements"]
+```
+
 ## Model and workflow
 
 The Jupyter notebook follows this workflow:
