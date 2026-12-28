@@ -4,16 +4,9 @@ A beginner machine-learning project that classifies Iris flowers into three spec
 
 ## Visual workflow
 
-```mermaid
-flowchart TD
-    A["Load Iris dataset"] --> B["Explore and visualize data"]
-    B --> C["Stratified 80/20 train-test split"]
-    C --> D["Train Random Forest (100 trees)"]
-    D --> E["Predict test labels"]
-    E --> F["Evaluate: accuracy, report, confusion matrix"]
-    D --> G["Feature importance"]
-    G --> H["Try new flower measurements"]
-```
+![Iris Flower Classification workflow](assets/iris-classification-workflow.svg)
+
+*Workflow diagram of the notebook's dataset, training, prediction, and evaluation steps.*
 
 ## Model and workflow
 
