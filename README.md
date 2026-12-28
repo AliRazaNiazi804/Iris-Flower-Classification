@@ -2,6 +2,12 @@
 
 A beginner machine-learning project that classifies Iris flowers into three species using the built-in Iris dataset from scikit-learn.
 
+## Notebook UI / analysis preview
+
+![Iris notebook analysis UI preview](assets/iris-notebook-ui-preview.svg)
+
+*Conceptual notebook-style presentation of the dataset and evaluation workflow. It is not a screenshot of a live notebook or a claim about a specific model score.*
+
 ## Visual workflow
 
 ![Iris Flower Classification workflow](assets/iris-classification-workflow.svg)
